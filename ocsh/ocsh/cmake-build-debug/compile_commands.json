@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/taha/CLionProjects/ocsh/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles/opsh.dir/ocsh.c.o -c /home/taha/CLionProjects/ocsh/ocsh.c",
+  "file": "/home/taha/CLionProjects/ocsh/ocsh.c",
+  "output": "/home/taha/CLionProjects/ocsh/cmake-build-debug/CMakeFiles/opsh.dir/ocsh.c.o"
+}
+]

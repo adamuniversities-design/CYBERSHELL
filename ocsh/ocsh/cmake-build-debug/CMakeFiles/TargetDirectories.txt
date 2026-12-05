@@ -1,0 +1,3 @@
+/home/taha/CLionProjects/ocsh/cmake-build-debug/CMakeFiles/opsh.dir
+/home/taha/CLionProjects/ocsh/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/taha/CLionProjects/ocsh/cmake-build-debug/CMakeFiles/rebuild_cache.dir
